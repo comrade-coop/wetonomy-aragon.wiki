@@ -2,7 +2,7 @@
 
 <br/>
 <p align="center">
-  <img src="https://cdn-images-1.medium.com/max/800/1*7oBCKmvgPxIQqyiv2aGDuA.png" alt="Wetonomy"/>
+  <img src="http://wetonomy.com/wp-content/uploads/2018/09/wt-logo-1.png" alt="Wetonomy"/>
 </p>
 <br/>
 
