@@ -1,8 +1,8 @@
-[Home][home]
+#### [Home][home]
 
-[Wetonomy Toolkit][toolkit]
+#### [Wetonomy Toolkit][toolkit]
 
-[Tools & Libs Used][tools]
+#### [Tools & Libs Used][tools]
 
 [home]: https://github.com/comrade-coop/wetonomy/wiki
 [toolkit]: https://github.com/comrade-coop/wetonomy/wiki/Wetonomy-Toolkit
