@@ -1,7 +1,5 @@
 #### [Home][home]
-
 #### [Wetonomy Toolkit][toolkit]
-
 #### [Tools & Libs Used][tools]
 
 [home]: https://github.com/comrade-coop/wetonomy/wiki
