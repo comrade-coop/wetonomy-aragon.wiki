@@ -34,10 +34,12 @@ The front end of the apps is built with react+redux as well as the Aragon UI com
 * ConnectedApp.js — the entry point that loads the components once the wrapper message is ‘ready’
 * contractWorker.js (available for apps with UI) — the connection between the wrapper and the components
 <br/>
+
 ### Tasks App
 The Task App is the assembly point of the tasks in the organization. This is the place where each member can follow the activities inside the DAO, get a task or reward it. The dashboard contains separate screens:
 
 <br/>
+
 **News Feed**
 
 The place to follow all recent activities and act on them. The app will enable each member to track what is happening in the organization, what tasks are added to the board, vote for a task, thus making it more important, accept a task and follow its progress.
