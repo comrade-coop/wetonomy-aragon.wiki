@@ -6,85 +6,48 @@
 </p>
 <br/>
 
-Wetonomy is a set of applications and templates built on top of AragonOS that streamlines the creation of DAOs (Decentralized Autonomous Organization), allowing teams, companies, and organizations to collaborate, share profits, finance ideas and award contributions.
+<br/><br/>
 
-All in all, Wetonomy is a DAO aiming to make the participants in an organization care about its future, benefit from it and strive for its best together. Wetonomy is the way to start working with each other, not for one another.
+Let's create a new world, a world of DAOs, where people work cooperatively, ***WITH*** each other, ***NOT FOR*** one another.
+How? With Wetonomy - an opinionated set of applications and templates built on top of AragonOS that streamlines the creation of DAOs, allowing teams, companies, and organizations to collaborate, share profits, finance ideas and award contributions.
+The first and most important question, when you are building an organization is: How you incentivize the people, contributing to the organization, with its future success and earnings?
+Wetonomy implements an innovative solution called High-Risk Automated Debt that allows all the contributors to a DAO to benefit from its future success. All contributors receive debt tokens for their contribution, which are then automatically bought back with the earnings of the DAO.
+
+<br/>
+
+
+## Complex debt classes and buyback pipeline
+Having the buyback mechanism implemented as programmatic smart contracts, we have the freedom to define a rich and expressive set of rules for different pools and classes of debt. Each of them can be bought back with different cash stream, including dynamic allocations based on certain rules. Thus, the buyback mechanism can be presented as Directed Acyclic Graph (DAG) of pools and their buy-back rules.
+
+<br/>
+
+## Debt issuance and distribution (High-Risk Automated Debt) 
+Debt issuance should follow predefined rules to ensure that all participants are fairly rewarded. Different debt classes might follow different procedures for issuing and distributing the debt, but also a default schema needs to allow fair remuneration of the contributors. We are suggesting such a mechanism based on peer-to-peer rewards and task bounties.
+Here is how it works. An automatic inflation mechanism issues new token reward allowance based on the produced Units of Work (e.g. hours) within the DAO. This amount is then distributed among the team members based on their reputation. These are not tokens yet, but allowance to reward tokens.
+The members of the DAO can use their reward allowance to crowdfund bounties within the network or reward peers for their achievements. To incentivize active participation, in case the reward allowance is not used actively, it starts burning, thus lowering the power of inactive members. Certain constraints also apply to prevent edge cases like someone rewarding only one person and no one else.
+ 
+<br />
+<p align="center" >
+  <img width="65%" src="http://wetonomy.com/wp-content/uploads/2018/09/risk-1.svg" alt="Hight Risk Automated Debt"/>
+</p>
+<br/>
+ 
+ 
+## Fundraising
+Investors can give standard loans to the DAOs which can be accounted on the blockchain using debt tokens. This means that each token will be automatically bought back on a fixed price of let’s say 1 euro. This is automatically triggered when the DAO receives income and certain percentage from it goes through the buy-back pipeline.
+
+<br/>
+
+## Implementation in cooperatives
+If you are wondering how a DAO translates to a legal entity, it’s a cooperative. The cooperative entities are literally decentralized autonomous organizations in legal terms. Thus, the Wetonomy toolkit is most naturally applied in cooperatives which seek to be even more decentralized and autonomous, by applying a blockchain governance model.
+We are a cooperative too and we need Wetonomy for our own governance and incentivization backbone. We have already adopted the model using spreadsheets and we will continue to utilize any new piece of the software we implement, thus serving as early adopters of the system.
+ 
+<br/>
+
+## Implementation in companies
+Wetonomy can be also applied as an add-on to already established and running classical companies, even without going through any major refactorings of their structure. In practice, Wetonomy can be used as a blockchain based employee engagement and a bonus system for SMEs. It can also streamline the fundraising for a business by serving as a loan investment tracking tool.
+<br/><br/> <br/>
+
 
 You can find more in-depth info about the idea behind Wetonomy, its ideology and the way it works as a proof of concept in our [**Comrade Cooperative**](https://comradecoop.com/) in those two blog posts — ‘The road to building a working DAO’ —  [part 1](https://comradecoop.com/wetonomy-the-road-to-a-working-dao/)and [part 2](https://comradecoop.com/wetonomy-the-road-to-a-working-dao-part-2/).
 <br/>
-
-
-## Wetonomy Toolkit
-
-
-It’s built on top of Aragon - a great basis for creating decentralized organizations that provide easy-to-assemble pieces for developing your own DAO on the Ethereum blockchain. It comprises aragonOS (smart contract framework), aragon.js (lib for interacting with the state of the dapp) and aragonUI (components for building the UI of the dapp).
-
-The current state of Wetonomy (as it is work-in-progress) consists of a couple of Aragon apps that can be used either together for a fully functional Wetonomy or separately as single apps — Tasks, Time Tracking, Members, Token Manager App.
-
-<br/>
-<p align="center">
-  <img src="https://cdn-images-1.medium.com/max/800/1*GcdlBLlezyYZg3MrGuVoxg.png" alt="Wetonomy Structure"/>
-</p>
-<br/>
-
-The front end of the apps is built with react+redux as well as the Aragon UI components. The main components of each app are:
-
-* contracts folder — contains the smart contracts and the required interfaces
-* app folder — contains the code for the React part of the app
-* ConnectedApp.js — the entry point that loads the components once the wrapper message is ‘ready’
-* contractWorker.js (available for apps with UI) — the connection between the wrapper and the components
-<br/>
-
-### Tasks App
-The Task App is the assembly point of the tasks in the organization. This is the place where each member can follow the activities inside the DAO, get a task or reward it. The dashboard contains separate screens:
-
-<br/>
-
-**News Feed**
-
-The place to follow all recent activities and act on them. The app will enable each member to track what is happening in the organization, what tasks are added to the board, vote for a task, thus making it more important, accept a task and follow its progress.
-
-<br/>
-<p align="center">
-  <img width="600" src="https://cdn-images-1.medium.com/max/800/1*5Cj8WgZoMEYWk2kFt3j5dQ.jpeg" alt="Wetonomy Newsfeed Screen"/>
-</p>
-<br/>
-
-**Board**
-
-A Trello-like visualization of the status of all tasks in the organization. Tasks are separated into columns — unassigned (all tasks in the organization that are not yet owned by a particular member), assigned, in progress and done.
-<br/>
-<p align="center">
-  <img width="600" src="https://cdn-images-1.medium.com/max/800/1*UP0Ow2aFtqsJ-YDPwtE3ug.jpeg" alt="Wetonomy Board Screen"/>
-</p>
-<br/>
-
-Each task can be either accepted (saying — -I’ll do it), rewarded with various amounts of tokens (saying — ok, let’s boost the attractiveness of this item as it seems to be important) or transferred through the columns thus updating its status from unassigned to accepted, in progress and in review.
-<br/>
-### Time Tracking App
-A calendar-like view for managing the tasks each member has. He/she will be able to add new tasks to the project, update them and track the hours spent on it. The more time is spent on it, the larger is the block on a corresponding day.
-
-Once the hours are tracked (pushed to the blockchain), the inflation for them is generated.
-
-<br/>
-<p align="center">
-  <img width="600"  src="https://cdn-images-1.medium.com/max/600/1*z_OvoR-AL_JfLNAjC50gwA.jpeg" alt="Wetonomy Time Tracking App"/>
-</p>
-<br/>
-
-### Members App
-This section is meant to visualize the members inside the organization. A user can add a new member by setting its name, account address, and level and signing the transaction with his account. Each member’s pay rate is set based on his/her seniority.
-
-All members of an organization will be listed in the table and their properties might be editable by a user based on his permissions. The reputation is gained based on everyone’s performance.
-
-<br/>
-<p align="center" >
-  <img width="600"  src="https://cdn-images-1.medium.com/max/800/1*CtSjvNd26c58j1Wc-nrblg.jpeg" alt="Wetonomy Members App"/>
-</p>
-<br/>
-
-### Token Rewards Manager App
-
-It handles the distribution of the tokens based on the inflation generated by each member. Once a user tracks her/his hours, the inflation is generated and then spread to the others in the organization. Each member will get tokens based on her/his reputation that can be awarded to tasks afterward.
-
-Currently, this app does not have a UI, but rather just smart contracts for handling the logic for rewarding and claiming tokens based on the generated inflation.
