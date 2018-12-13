@@ -5,7 +5,7 @@ Wetonomy flow:
     There are two fundamental things that you must do: 
 * create a member
 <p align="center">
-  <img src="https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj896q-hJ3fAhXNKlAKHYseB4UQjRx6BAgBEAU&url=https%3A%2F%2Fwww.pexels.com%2Fphoto%2Fnature-red-love-romantic-67636%2F&psig=AOvVaw3k32MNcx589shDpYyd1csP&ust=1544798360261485" alt="Members App"/>
+  <img src="https://lh4.googleusercontent.com/d0Ac1qHuqNvZvqVUzpaQvt3Ea4LZK_mthKschH2C2S7Hf5j2Hqc7HiPU8LCKoXW6K3Fx2bMdC8NUNh8w758X=w1920-h1021" alt="Members App"/>
 </p>
 
 ![Member Form](https://drive.google.com/open?id=1iPJtmfaHXrJRg4EM9IxkJqj9FMRn2E1F)
