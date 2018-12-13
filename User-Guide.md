@@ -4,11 +4,12 @@
 Wetonomy flow:
     There are two fundamental things that you must do: 
 * create a member
+
 <p align="center">
-  <img src="https://lh4.googleusercontent.com/d0Ac1qHuqNvZvqVUzpaQvt3Ea4LZK_mthKschH2C2S7Hf5j2Hqc7HiPU8LCKoXW6K3Fx2bMdC8NUNh8w758X=w1920-h1021" alt="Members App"/>
+<img src="https://lh3.googleusercontent.com/r7hMycIqfYjm0fXSyhLi6sljvhhCB6P1B0j1mGC8SBzgR_T77o2zMnhpQtDwRTF7_z9d5kmDq4ga_Eg3G6IB=w1920-h1021-rw" alt="Members App"/>
+  <img src="https://lh4.googleusercontent.com/d0Ac1qHuqNvZvqVUzpaQvt3Ea4LZK_mthKschH2C2S7Hf5j2Hqc7HiPU8LCKoXW6K3Fx2bMdC8NUNh8w758X=w1920-h1021" alt="Member Form"/>
 </p>
 
-![Member Form](https://drive.google.com/open?id=1iPJtmfaHXrJRg4EM9IxkJqj9FMRn2E1F)
 * track hours
 ![Time Tracking App](https://drive.google.com/open?id=1eZeNxe_7WDBSGgSg5UTca4lAyPThPa3t)
 
