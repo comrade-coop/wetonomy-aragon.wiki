@@ -4,7 +4,9 @@
 Wetonomy flow:
     There are two fundamental things that you must do: 
 * create a member
-![Members App](https://drive.google.com/open?id=1jn_p_pYPsz1MA9ZymqPoc5OvwBWCs6Lv)
+<p align="center">
+  <img src="https://drive.google.com/open?id=1jn_p_pYPsz1MA9ZymqPoc5OvwBWCs6Lv" alt="Members App"/>
+</p>
 
 ![Member Form](https://drive.google.com/open?id=1iPJtmfaHXrJRg4EM9IxkJqj9FMRn2E1F)
 * track hours
