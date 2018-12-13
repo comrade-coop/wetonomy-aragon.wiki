@@ -28,13 +28,19 @@ With them you can operate with the other Wetonomy Apps.
 
 All your actions are stored in the Activity Bag so that you can sync the transactions to the blockchain simultaneously.
 
-![Activity Bag](https://drive.google.com/open?id=1H07SmieLaeRNbOAxD9zlKuMniUEuFW4g)
+<p align="center">
+<img src="https://lh6.googleusercontent.com/0LLlElN6GOazWf7ZPKDPyiOxiqrthyvQCpWx51V-ZzIETyv4ls_-v0fshnE8YqfpTszG99Qb8u0bHKAbxQ3F=w1920-h1021-rw" alt="Activity Bag"/>
+</p>
 
 When you fulfil a task successfully you receive Wetonomy Debt Tokens.  With them in the Wetonomy Parameters App you can issue voting, which is based on the amount of debt tokens issued at the creation of the vote. For example if there are issued 100 debt tokens and you own 40 of them you vote has 40% power.
 
 * Wetonomy Parameters App:  it keeps track of Wetonomy Tokens and allows you to issue a voting. 
 
-![Parameters App](https://drive.google.com/open?id=1Aq47EZn2gg9NFPEzOTkWMIvDxC-z_hh8)
+<p align="center">
+<img src="https://lh5.googleusercontent.com/LJYi89oLTDVqHuzPl5GPSg2YrCOIn1SF8dVLSg4qrev0HpRs1cE-YawEVXxN8XDqQHG3LpvEAmhVt1twNXk2=w1920-h1021-rw" alt="Parameters App"/>
+</p>
 
 Issuing voting
-![Issuing Voting](https://drive.google.com/open?id=1cmUzsYRAF095tDSVIQEFMFB0TYxOfMNd)
+<p align="center">
+<img src="https://lh6.googleusercontent.com/87Y2_IO7pH8JAIZvSxYtsyvTdm7r5MleVva6IW1m_SjYUFZDFqTwa4CQpicMaDOlNEDIlvMUXlV-7u4zWNIE=w1920-h1021" alt="Issuing Voting"/>
+</p>
