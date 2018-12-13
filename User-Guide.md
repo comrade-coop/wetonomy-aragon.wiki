@@ -40,7 +40,7 @@ When you fulfil a task successfully you receive Wetonomy Debt Tokens.  With them
 <img src="https://lh5.googleusercontent.com/LJYi89oLTDVqHuzPl5GPSg2YrCOIn1SF8dVLSg4qrev0HpRs1cE-YawEVXxN8XDqQHG3LpvEAmhVt1twNXk2=w1920-h1021-rw" alt="Parameters App"/>
 </p>
 
-Issuing voting
 <p align="center">
+Issuing voting
 <img src="https://lh6.googleusercontent.com/87Y2_IO7pH8JAIZvSxYtsyvTdm7r5MleVva6IW1m_SjYUFZDFqTwa4CQpicMaDOlNEDIlvMUXlV-7u4zWNIE=w1920-h1021" alt="Issuing Voting"/>
 </p>
