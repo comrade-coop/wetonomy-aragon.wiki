@@ -41,6 +41,6 @@ When you fulfil a task successfully you receive Wetonomy Debt Tokens.  With them
 </p>
 
 <p align="center">
-Issuing voting
+Issuing voting </br>
 <img src="https://lh6.googleusercontent.com/87Y2_IO7pH8JAIZvSxYtsyvTdm7r5MleVva6IW1m_SjYUFZDFqTwa4CQpicMaDOlNEDIlvMUXlV-7u4zWNIE=w1920-h1021" alt="Issuing Voting"/>
 </p>
