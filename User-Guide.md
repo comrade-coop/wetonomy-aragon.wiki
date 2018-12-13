@@ -11,14 +11,20 @@ Wetonomy flow:
 </p>
 
 * track hours
-![Time Tracking App](https://drive.google.com/open?id=1eZeNxe_7WDBSGgSg5UTca4lAyPThPa3t)
+<p align="center">
+<img src="https://lh5.googleusercontent.com/gczdnzTTmhoVAiycy3IqBoYcTpoHeYw83G9f4F98f4OWeVaIK74xCb4zIt0GKvI19sXNd008_PN8db2fwHDQ=w1920-h1021-rw" alt="Time Tracking App"/>
+</p>
+
 
 After doing that you should have Wetonomy Reward Tokens 
-![Reward Tokens](https://drive.google.com/open?id=1oHjUQvWtEy5ZV1vVZ8E2VMK57BFbbGx8)
+<p align="center">
+<img src="https://lh6.googleusercontent.com/Oq4onUzmuRiSqmJ4djnBFNx2Z0pA8og8wZafyM0wClXlT_2ocdWlyACmQHpACIKgU8IIGukz-w_XK1rTGSU7=w1920-h1021" alt="Reward Tokens"/>
+</p>
 
 With them you can operate with the other Wetonomy Apps.
 * Wetonomy Task Board - this is a bounty system where you give reward to the other members of your team. Despite the bounties it implements simple task board with its basic functionality
-![Task Board App](https://drive.google.com/open?id=1ISQfBAwDmlr8-QIRD0KxDUMwGNE2cOiL)
+<img src="https://lh5.googleusercontent.com/yNVl5JRhcjsEkHWlL4KJeGtlk3R_XjkwGZu_LFH_vB6y9WBV1pFGrGV1zfWVhbXi-Bz9_n2AGDOUj4800s4y=w1920-h1021-rw" alt="Task Board App"/>
+</p>
 
 All your actions are stored in the Activity Bag so that you can sync the transactions to the blockchain simultaneously.
 
