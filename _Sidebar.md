@@ -1,10 +1,10 @@
-* #### [Home][home]
-  * #### [Wetonomy Toolkit][toolkit]
-  * #### [Roadmap][roadmap]
-* Useful Resources
-  * #### [Tools & Libs Used][tools]
-  * #### [Onboarding][resources]
-* #### [User Guide][userguide]
+* ### [Home][home]  
+  * ### [Wetonomy Toolkit][toolkit]  
+  * ### [Roadmap][roadmap]  
+* ### Useful Resources  
+  * ### [Tools & Libs Used][tools]  
+  * ### [Onboarding][resources]  
+* ### [User Guide][userguide]
 
 
 
