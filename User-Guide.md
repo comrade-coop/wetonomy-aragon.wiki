@@ -39,8 +39,7 @@ When you fulfil a task successfully you receive Wetonomy Debt Tokens.  With them
 <p align="center">
 <img src="https://github.com/comrade-coop/wetonomy/blob/wetonomy-UI-fixes/images/parameters.png?raw=true" alt="Parameters App"/>
 </p>
-
+<p align="center">Issuing voting</p>
 <p align="center">
-Issuing voting </br>
 <img src="https://github.com/comrade-coop/wetonomy/blob/wetonomy-UI-fixes/images/change_parameter.png?raw=true" alt="Issuing Voting"/>
 </p>
