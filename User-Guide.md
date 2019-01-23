@@ -6,7 +6,7 @@ Wetonomy flow:
 * create a member
 
 <p align="center">
-<img src="https://lh5.googleusercontent.com/OiIBjC461M6soKMQEZvwPoJ4j2Cm2lMqxpXGI-gXA3o4cNHo0CLkoiEHvrewC1dJosaDGasTSAUQ-FA5tgAP=w1920-h972-rw" alt="Members App"/>
+<img src="https://github.com/comrade-coop/wetonomy/blob/wetonomy-UI-fixes/images/members.jpg?raw=true" alt="Members App"/>
   <img src="https://lh4.googleusercontent.com/d0Ac1qHuqNvZvqVUzpaQvt3Ea4LZK_mthKschH2C2S7Hf5j2Hqc7HiPU8LCKoXW6K3Fx2bMdC8NUNh8w758X=w1920-h1021" alt="Member Form"/>
 </p>
 
