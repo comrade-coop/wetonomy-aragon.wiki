@@ -1,7 +1,13 @@
 # Wetonomy User Guide 
 
 
-Wetonomy flow:
+**Requirements:**
+Metamask extention: https://metamask.io
+Rinkeby tokens: https://faucet.rinkeby.io (so that you can pay the gas of the transaction)
+Connect your Metamask to the Rinkeby testnet.
+
+
+**Wetonomy flow:**
     There are two fundamental things that you must do: 
 * create a member
 
