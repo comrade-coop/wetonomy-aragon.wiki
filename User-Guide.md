@@ -2,8 +2,8 @@
 
 
 **Requirements:**
-Metamask extention: https://metamask.io
-Rinkeby tokens: https://faucet.rinkeby.io (so that you can pay the gas of the transaction)
+* Metamask extention: https://metamask.io
+* Rinkeby tokens: https://faucet.rinkeby.io (so that you can pay the gas of the transaction)
 Connect your Metamask to the Rinkeby testnet.
 
 
